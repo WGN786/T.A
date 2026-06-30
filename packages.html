@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Packages | Waleed Travels</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo">Waleed<span>.</span>Travels</a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="packages.html" class="active">Packages</a></li>
+                <li><a href="booking.html">Book Now</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="#" data-modal="login">Login</a></li>
+                <li><a href="#" data-modal="signup" class="nav-cta">Sign Up</a></li>
+            </ul>
+        </nav>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>Travel Packages</h1>
+            <p>Discover our handpicked collection of extraordinary travel experiences</p>
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <span>Packages</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="filter-bar">
+                <button class="filter-btn active" data-filter="all">All Packages</button>
+                <button class="filter-btn" data-filter="domestic">Domestic</button>
+                <button class="filter-btn" data-filter="international">International</button>
+                <button class="filter-btn" data-filter="adventure">Adventure</button>
+                <button class="filter-btn" data-filter="romantic">Romantic</button>
+                <button class="filter-btn" data-filter="luxury">Luxury</button>
+            </div>
+
+            <div class="packages-grid">
+                <div class="package-card" data-category="domestic">
+                    <div class="package-image">
+                        <img src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=600" alt="Turkey">
+                        <span class="package-badge">Domestic</span>
+                    </div>
+                    <div class="package-content">
+                        <h3>Turkey Discovery Tour</h3>
+                        <div class="package-meta">
+                            <span>8 Days / 7 Nights</span>
+                            <span>2-10 People</span>
+                        </div>
+                        <p>Explore Istanbul, Cappadocia, and Pamukkale with guided tours and luxury stays.</p>
+                        <div class="package-price">
+                            <div class="price">$1,800 <small>/person</small></div>
+                            <button class="book-btn" onclick="location.href='booking.html'">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="package-card" data-category="international">
+                    <div class="package-image">
+                        <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=600" alt="Dubai">
+                        <span class="package-badge">International</span>
+                    </div>
+                    <div class="package-content">
+                        <h3>Dubai Luxury Experience</h3>
+                        <div class="package-meta">
+                            <span>5 Days / 4 Nights</span>
+                            <span>2-6 People</span>
+                        </div>
+                        <p>Experience the glamour of Dubai with luxury hotels, desert safari, and shopping.</p>
+                        <div class="package-price">
+                            <div class="price">$1,200 <small>/person</small></div>
+                            <button class="book-btn" onclick="location.href='booking.html'">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="package-card" data-category="romantic">
+                    <div class="package-image">
+                        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600" alt="Maldives">
+                        <span class="package-badge">Romantic</span>
+                    </div>
+                    <div class="package-content">
+                        <h3>Maldives Paradise Retreat</h3>
+                        <div class="package-meta">
+                            <span>7 Days / 6 Nights</span>
+                            <span>2 People</span>
+                        </div>
+                        <p>Overwater villas, private beaches, and crystal-clear waters await you.</p>
+                        <div class="package-price">
+                            <div class="price">$3,500 <small>/person</small></div>
+                            <button class="book-btn" onclick="location.href='booking.html'">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="package-card" data-category="adventure">
+                    <div class="package-image">
+                        <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=600" alt="Japan">
+                        <span class="package-badge">Adventure</span>
+                    </div>
+                    <div class="package-content">
+                        <h3>Japan Cultural Journey</h3>
+                        <div class="package-meta">
+                            <span>10 Days / 9 Nights</span>
+                            <span>2-8 People</span>
+                        </div>
+                        <p>Discover ancient temples, modern cities, and authentic Japanese cuisine.</p>
+                        <div class="package-price">
+                            <div class="price">$2,800 <small>/person</small></div>
+                            <button class="book-btn" onclick="location.href='booking.html'">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="package-card" data-category="luxury">
+                    <div class="package-image">
+                        <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=600" alt="Paris">
+                        <span class="package-badge">Luxury</span>
+                    </div>
+                    <div class="package-content">
+                        <h3>Paris Romance Package</h3>
+                        <div class="package-meta">
+                            <span>6 Days / 5 Nights</span>
+                            <span>2 People</span>
+                        </div>
+                        <p>City of lights awaits with Eiffel Tower views, wine tasting, and gourmet dining.</p>
+                        <div class="package-price">
+                            <div class="price">$2,400 <small>/person</small></div>
+                            <button class="book-btn" onclick="location.href='booking.html'">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="package-card" data-category="domestic">
+                    <div class="package-image">
+                        <img src="https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?w=600" alt="Switzerland">
+                        <span class="package-badge">Domestic</span>
+                    </div>
+                    <div class="package-content">
+                        <h3>Swiss Alps Adventure</h3>
+                        <div class="package-meta">
+                            <span>9 Days / 8 Nights</span>
+                            <span>2-6 People</span>
+                        </div>
+                        <p>Breathtaking mountain scenery, scenic train rides, and cozy alpine chalets.</p>
+                        <div class="package-price">
+                            <div class="price">$3,200 <small>/person</small></div>
+                            <button class="book-btn" onclick="location.href='booking.html'">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="package-card" data-category="international">
+                    <div class="package-image">
+                        <img src="https://images.unsplash.com/photo-1555881400-74d7acaacd8b?w=600" alt="Thailand">
+                        <span class="package-badge">International</span>
+                    </div>
+                    <div class="package-content">
+                        <h3>Thailand Beach Paradise</h3>
+                        <div class="package-meta">
+                            <span>7 Days / 6 Nights</span>
+                            <span>2-8 People</span>
+                        </div>
+                        <p>Phi Phi Islands, Bangkok temples, and Thai cuisine adventure.</p>
+                        <div class="package-price">
+                            <div class="price">$950 <small>/person</small></div>
+                            <button class="book-btn" onclick="location.href='booking.html'">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="package-card" data-category="adventure">
+                    <div class="package-image">
+                        <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=600" alt="Nepal">
+                        <span class="package-badge">Adventure</span>
+                    </div>
+                    <div class="package-content">
+                        <h3>Nepal Everest Base Camp</h3>
+                        <div class="package-meta">
+                            <span>14 Days / 13 Nights</span>
+                            <span>4-12 People</span>
+                        </div>
+                        <p>Trek to the base camp of the world's highest mountain with expert guides.</p>
+                        <div class="package-price">
+                            <div class="price">$2,100 <small>/person</small></div>
+                            <button class="book-btn" onclick="location.href='booking.html'">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="package-card" data-category="romantic">
+                    <div class="package-image">
+                        <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?w=600" alt="Santorini">
+                        <span class="package-badge">Romantic</span>
+                    </div>
+                    <div class="package-content">
+                        <h3>Santorini Honeymoon</h3>
+                        <div class="package-meta">
+                            <span>6 Days / 5 Nights</span>
+                            <span>2 People</span>
+                        </div>
+                        <p>Blue domes, stunning sunsets, and romantic cliffside dinners in Greece.</p>
+                        <div class="package-price">
+                            <div class="price">$2,600 <small>/person</small></div>
+                            <button class="book-btn" onclick="location.href='booking.html'">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section newsletter-section">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Subscribe for Exclusive Deals</h2>
+                <p>Get special offers and travel inspiration delivered to your inbox.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a href="index.html" class="logo">Waleed<span>.</span>Travels</a>
+                    <p>Your trusted partner for unforgettable travel experiences.</p>
+                    <div class="social-links">
+                        <a href="#">FB</a>
+                        <a href="#">IG</a>
+                        <a href="#">TW</a>
+                        <a href="#">YT</a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="packages.html">Packages</a></li>
+                        <li><a href="booking.html">Book Now</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Destinations</h4>
+                    <ul>
+                        <li><a href="#">Dubai</a></li>
+                        <li><a href="#">Maldives</a></li>
+                        <li><a href="#">Japan</a></li>
+                        <li><a href="#">Turkey</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links footer-contact">
+                    <h4>Contact Us</h4>
+                    <p>📍 123 Travel Street, City</p>
+                    <p>📞 +1 234 567 890</p>
+                    <p>✉️ info@waleedtravels.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Waleed Travels. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal-overlay" id="loginModal">
+        <div class="modal">
+            <button class="modal-close">&times;</button>
+            <h2>Welcome Back</h2>
+            <p class="subtitle">Login to access your bookings and exclusive deals</p>
+            <form>
+                <div class="form-group">
+                    <label>Email Address</label>
+                    <input type="email" placeholder="Enter your email" required>
+                </div>
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" placeholder="Enter your password" required>
+                </div>
+                <button type="submit" class="submit-btn">Login</button>
+            </form>
+            <p class="switch-text">Don't have an account? <a data-switch="signup">Sign up</a></p>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="signupModal">
+        <div class="modal">
+            <button class="modal-close">&times;</button>
+            <h2>Create Account</h2>
+            <p class="subtitle">Join us and start your travel journey</p>
+            <form>
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" placeholder="Enter your name" required>
+                </div>
+                <div class="form-group">
+                    <label>Email Address</label>
+                    <input type="email" placeholder="Enter your email" required>
+                </div>
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" placeholder="Create a password" required>
+                </div>
+                <button type="submit" class="submit-btn">Sign Up</button>
+            </form>
+            <p class="switch-text">Already have an account? <a data-switch="login">Login</a></p>
+        </div>
+    </div>
+
+    <button class="scroll-top">↑</button>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

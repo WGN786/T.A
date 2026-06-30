@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Your Trip | Waleed Travels</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo">Waleed<span>.</span>Travels</a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="packages.html">Packages</a></li>
+                <li><a href="booking.html" class="active">Book Now</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="#" data-modal="login">Login</a></li>
+                <li><a href="#" data-modal="signup" class="nav-cta">Sign Up</a></li>
+            </ul>
+        </nav>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>Complete Your Booking</h1>
+            <p>Fill in your details to secure your dream vacation</p>
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <span>Booking</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="booking-wrapper">
+                
+                <div class="booking-summary">
+                    <h2>Your Selection</h2>
+                    <div style="font-size: 1.2rem; margin-bottom: 25px; font-weight: 300; color: var(--text-light);">Maldives Paradise Retreat</div>
+                    
+                    <div class="summary-row">
+                        <span>Duration</span>
+                        <span>7 Days / 6 Nights</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Destination</span>
+                        <span>Maldives</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Package Type</span>
+                        <span>Romantic / Luxury</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Accommodation</span>
+                        <span>Overwater Villa</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Meals</span>
+                        <span>All Inclusive</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Airport Transfer</span>
+                        <span>Speed Boat</span>
+                    </div>
+                    
+                    <div class="summary-total">
+                        <span>Total</span>
+                        <span>$3,500</span>
+                    </div>
+                </div>
+
+                <div class="booking-form-card">
+                    <h3>Personal Information</h3>
+                    
+                    <form id="bookingForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>First Name</label>
+                                <input type="text" placeholder="Enter first name" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Last Name</label>
+                                <input type="text" placeholder="Enter last name" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Email Address</label>
+                                <input type="email" placeholder="Enter email" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Phone Number</label>
+                                <input type="tel" placeholder="Enter phone number" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Check-in Date</label>
+                                <input type="date" id="checkin" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Number of Guests</label>
+                                <select required>
+                                    <option value="">Select guests</option>
+                                    <option>1 Guest</option>
+                                    <option>2 Guests</option>
+                                    <option>3 Guests</option>
+                                    <option>4 Guests</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <h3 style="margin-top: 30px;">Payment Method</h3>
+                        
+                        <div class="payment-methods">
+                            <div class="payment-method active">
+                                💳 Credit Card
+                            </div>
+                            <div class="payment-method">
+                                🏦 Bank Transfer
+                            </div>
+                            <div class="payment-method">
+                                📱 Digital Wallet
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Card Number</label>
+                                <input type="text" placeholder="1234 5678 9012 3456" maxlength="19">
+                            </div>
+                            <div class="form-group">
+                                <label>Card Holder</label>
+                                <input type="text" placeholder="Name on card">
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Expiry Date</label>
+                                <input type="text" placeholder="MM/YY" maxlength="5">
+                            </div>
+                            <div class="form-group">
+                                <label>CVV</label>
+                                <input type="text" placeholder="123" maxlength="4">
+                            </div>
+                        </div>
+
+                        <div class="form-group" style="margin-top: 15px;">
+                            <label>Special Requests</label>
+                            <textarea placeholder="Any dietary requirements, special occasions, or preferences..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 20px; padding: 16px;">
+                            Confirm Booking - $3,500
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="section newsletter-section">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Need Help with Your Booking?</h2>
+                <p>Our travel experts are available 24/7 to assist you.</p>
+                <a href="contact.html" class="btn btn-primary">Contact Us</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a href="index.html" class="logo">Waleed<span>.</span>Travels</a>
+                    <p>Your trusted partner for unforgettable travel experiences.</p>
+                    <div class="social-links">
+                        <a href="#">FB</a>
+                        <a href="#">IG</a>
+                        <a href="#">TW</a>
+                        <a href="#">YT</a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="packages.html">Packages</a></li>
+                        <li><a href="booking.html">Book Now</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Destinations</h4>
+                    <ul>
+                        <li><a href="#">Dubai</a></li>
+                        <li><a href="#">Maldives</a></li>
+                        <li><a href="#">Japan</a></li>
+                        <li><a href="#">Turkey</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links footer-contact">
+                    <h4>Contact Us</h4>
+                    <p>📍 123 Travel Street, City</p>
+                    <p>📞 +1 234 567 890</p>
+                    <p>✉️ info@waleedtravels.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Waleed Travels. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal-overlay" id="loginModal">
+        <div class="modal">
+            <button class="modal-close">&times;</button>
+            <h2>Welcome Back</h2>
+            <p class="subtitle">Login to access your bookings</p>
+            <form>
+                <div class="form-group">
+                    <label>Email Address</label>
+                    <input type="email" placeholder="Enter your email" required>
+                </div>
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" placeholder="Enter your password" required>
+                </div>
+                <button type="submit" class="submit-btn">Login</button>
+            </form>
+            <p class="switch-text">Don't have an account? <a data-switch="signup">Sign up</a></p>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="signupModal">
+        <div class="modal">
+            <button class="modal-close">&times;</button>
+            <h2>Create Account</h2>
+            <p class="subtitle">Join us and start your travel journey</p>
+            <form>
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" placeholder="Enter your name" required>
+                </div>
+                <div class="form-group">
+                    <label>Email Address</label>
+                    <input type="email" placeholder="Enter your email" required>
+                </div>
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" placeholder="Create a password" required>
+                </div>
+                <button type="submit" class="submit-btn">Sign Up</button>
+            </form>
+            <p class="switch-text">Already have an account? <a data-switch="login">Login</a></p>
+        </div>
+    </div>
+
+    <button class="scroll-top">↑</button>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

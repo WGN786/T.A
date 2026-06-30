@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Waleed Travels - Premium Travel Agency</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo">Waleed<span>.</span>Travels</a>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="packages.html">Packages</a></li>
+                <li><a href="booking.html">Book Now</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="#" data-modal="login">Login</a></li>
+                <li><a href="#" data-modal="signup" class="nav-cta">Sign Up</a></li>
+            </ul>
+        </nav>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <span class="hero-badge">Award Winning Travel Agency</span>
+                <h1>Discover Your Next <span>Adventure</span> With Us</h1>
+                <p>Experience the world's most breathtaking destinations with personalized travel packages designed just for you. From exotic beaches to mountain adventures.</p>
+                <div class="hero-buttons">
+                    <a href="packages.html" class="btn btn-primary">Explore Packages</a>
+                    <a href="contact.html" class="btn btn-outline">Contact Us</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <h3>500+</h3>
+                        <p>Happy Travelers</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>100+</h3>
+                        <p>Destinations</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>15+</h3>
+                        <p>Years Experience</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="search-section">
+        <div class="container">
+            <div class="search-bar">
+                <div class="search-tabs">
+                    <button class="search-tab active" data-tab="flights">Flights</button>
+                    <button class="search-tab" data-tab="hotels">Hotels</button>
+                    <button class="search-tab" data-tab="cars">Car Rental</button>
+                    <button class="search-tab" data-tab="packages">Packages</button>
+                </div>
+                <div class="search-form">
+                    <div class="form-group">
+                        <label>From</label>
+                        <input type="text" placeholder="City or Airport">
+                    </div>
+                    <div class="form-group">
+                        <label>To</label>
+                        <input type="text" placeholder="City or Airport">
+                    </div>
+                    <div class="form-group">
+                        <label>Departure</label>
+                        <input type="date">
+                    </div>
+                    <div class="form-group">
+                        <label>Passengers</label>
+                        <select>
+                            <option>1 Adult</option>
+                            <option>2 Adults</option>
+                            <option>3 Adults</option>
+                            <option>Family (2+2)</option>
+                        </select>
+                    </div>
+                    <button class="search-btn">Search</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Services</h2>
+                <p>We offer a wide range of travel services to make your journey seamless and memorable</p>
+                <div class="accent-line"></div>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">✈️</div>
+                    <h3>Flight Booking</h3>
+                    <p>Book domestic and international flights at competitive prices with flexible options.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🏨</div>
+                    <h3>Hotel Reservations</h3>
+                    <p>Handpicked luxury hotels and resorts worldwide for your perfect stay.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🚗</div>
+                    <h3>Car Rentals</h3>
+                    <p>Reliable car rental services at your destination for convenient exploration.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🎒</div>
+                    <h3>Tour Packages</h3>
+                    <p>Curated travel packages for every type of traveler and budget.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" style="background: var(--bg-white);">
+        <div class="container">
+            <div class="section-title">
+                <h2>Popular Destinations</h2>
+                <p>Explore our most sought-after travel packages loved by travelers worldwide</p>
+                <div class="accent-line"></div>
+            </div>
+            <div class="packages-grid">
+                <div class="package-card">
+                    <div class="package-image">
+                        <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=600" alt="Dubai">
+                        <span class="package-badge">Popular</span>
+                    </div>
+                    <div class="package-content">
+                        <h3>Dubai Luxury Experience</h3>
+                        <div class="package-meta">
+                            <span>5 Days / 4 Nights</span>
+                            <span>2-6 People</span>
+                        </div>
+                        <p>Experience the glamour of Dubai with luxury hotels, desert safari, and shopping.</p>
+                        <div class="package-price">
+                            <div class="price">$1,200 <small>/person</small></div>
+                            <button class="book-btn" onclick="location.href='booking.html'">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="package-card">
+                    <div class="package-image">
+                        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600" alt="Maldives">
+                        <span class="package-badge">Romantic</span>
+                    </div>
+                    <div class="package-content">
+                        <h3>Maldives Paradise Retreat</h3>
+                        <div class="package-meta">
+                            <span>7 Days / 6 Nights</span>
+                            <span>2 People</span>
+                        </div>
+                        <p>Overwater villas, private beaches, and crystal-clear waters await you.</p>
+                        <div class="package-price">
+                            <div class="price">$3,500 <small>/person</small></div>
+                            <button class="book-btn" onclick="location.href='booking.html'">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="package-card">
+                    <div class="package-image">
+                        <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=600" alt="Japan">
+                        <span class="package-badge">Adventure</span>
+                    </div>
+                    <div class="package-content">
+                        <h3>Japan Cultural Journey</h3>
+                        <div class="package-meta">
+                            <span>10 Days / 9 Nights</span>
+                            <span>2-8 People</span>
+                        </div>
+                        <p>Discover ancient temples, modern cities, and authentic Japanese cuisine.</p>
+                        <div class="package-price">
+                            <div class="price">$2,800 <small>/person</small></div>
+                            <button class="book-btn" onclick="location.href='booking.html'">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 40px;">
+                <a href="packages.html" class="btn btn-dark">View All Packages</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section features-section">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon">🛡️</div>
+                    <h3>100% Secure Booking</h3>
+                    <p>Your payment and personal information are always protected with advanced encryption.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">💰</div>
+                    <h3>Best Price Guarantee</h3>
+                    <p>We match any competitor's price and offer exclusive deals you won't find elsewhere.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">🎧</div>
+                    <h3>24/7 Support</h3>
+                    <p>Our dedicated support team is available round the clock to assist you anytime.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>What Our Travelers Say</h2>
+                <p>Real experiences from our satisfied customers around the world</p>
+                <div class="accent-line"></div>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"An absolutely incredible experience! The team at Waleed Travels made our honeymoon in Maldives truly magical. Every detail was perfect."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">SK</div>
+                        <div class="author-info">
+                            <h4>Sarah Khan</h4>
+                            <p>Maldives Trip</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"Best travel agency I've ever worked with. Professional, responsive, and they truly understand what travelers want. Highly recommended!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">AH</div>
+                        <div class="author-info">
+                            <h4>Ahmed Hassan</h4>
+                            <p>Dubai Trip</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"From booking to the actual trip, everything was seamless. The Japan package exceeded all our expectations. Will book again!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">FA</div>
+                        <div class="author-info">
+                            <h4>Fatima Ali</h4>
+                            <p>Japan Trip</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section newsletter-section">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Subscribe to Our Newsletter</h2>
+                <p>Get exclusive deals, travel tips, and destination guides delivered to your inbox.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a href="index.html" class="logo">Waleed<span>.</span>Travels</a>
+                    <p>Your trusted partner for unforgettable travel experiences. We craft personalized journeys that create lasting memories.</p>
+                    <div class="social-links">
+                        <a href="#" title="Facebook">FB</a>
+                        <a href="#" title="Instagram">IG</a>
+                        <a href="#" title="Twitter">TW</a>
+                        <a href="#" title="YouTube">YT</a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="packages.html">Packages</a></li>
+                        <li><a href="booking.html">Book Now</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Destinations</h4>
+                    <ul>
+                        <li><a href="#">Dubai</a></li>
+                        <li><a href="#">Maldives</a></li>
+                        <li><a href="#">Japan</a></li>
+                        <li><a href="#">Turkey</a></li>
+                        <li><a href="#">Europe</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links footer-contact">
+                    <h4>Contact Us</h4>
+                    <p>📍 123 Travel Street, City</p>
+                    <p>📞 +1 234 567 890</p>
+                    <p>✉️ info@waleedtravels.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Waleed Travels. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal-overlay" id="loginModal">
+        <div class="modal">
+            <button class="modal-close">&times;</button>
+            <h2>Welcome Back</h2>
+            <p class="subtitle">Login to access your bookings and exclusive deals</p>
+            <form>
+                <div class="form-group">
+                    <label>Email Address</label>
+                    <input type="email" placeholder="Enter your email" required>
+                </div>
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" placeholder="Enter your password" required>
+                </div>
+                <button type="submit" class="submit-btn">Login</button>
+            </form>
+            <p class="switch-text">Don't have an account? <a data-switch="signup">Sign up</a></p>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="signupModal">
+        <div class="modal">
+            <button class="modal-close">&times;</button>
+            <h2>Create Account</h2>
+            <p class="subtitle">Join us and start your travel journey</p>
+            <form>
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" placeholder="Enter your name" required>
+                </div>
+                <div class="form-group">
+                    <label>Email Address</label>
+                    <input type="email" placeholder="Enter your email" required>
+                </div>
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" placeholder="Create a password" required>
+                </div>
+                <button type="submit" class="submit-btn">Sign Up</button>
+            </form>
+            <p class="switch-text">Already have an account? <a data-switch="login">Login</a></p>
+        </div>
+    </div>
+
+    <button class="scroll-top">↑</button>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
